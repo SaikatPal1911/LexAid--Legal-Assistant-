@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LexAid - Your Legal Companion | West Bengal</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:wght@300;400;500;600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">
+    ⚖ LexAid
+    <span>West Bengal Legal Services</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#rights">Rights</a></li>
+    <li><a href="#lawyers">Lawyers</a></li>
+    <li><a href="#consultation">Consultation</a></li>
+    <li><a href="#constitution">Constitution</a></li>
+    <li><a href="#templates">Letters</a></li>
+    <li><a href="#ai">AI Advisor</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="btn-login" onclick="openModal('loginModal')">Login / Register</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">West Bengal's Premier Legal Platform</div>
+      <h1>Know Your <em>Rights.</em> Seek Justice.</h1>
+      <p class="hero-sub">LexAid brings the power of legal knowledge to every citizen of West Bengal. Access expert lawyers, AI-powered advice, constitutional rights, and ready-to-print legal letters — all in one place.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="openModal('consultModal')">Book Consultation</button>
+        <button class="btn-secondary" onclick="openModal('aiModal')">Ask AI Advisor</button>
+      </div>
+    </div>
+    <div class="judge-model">
+      <div class="judge-svg-wrap">
+        <div class="judge-glow"></div>
+        <svg viewBox="0 0 380 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0">
+          <!-- Background glow -->
+          <defs>
+            <radialGradient id="bodyGlow" cx="50%" cy="60%" r="50%">
+              <stop offset="0%" stop-color="#C9A84C" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#C9A84C" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="faceGlow" cx="50%" cy="30%" r="30%">
+              <stop offset="0%" stop-color="#E8C97A" stop-opacity="0.15"/>
+              <stop offset="100%" stop-color="#E8C97A" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="robeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1A1A2E"/>
+              <stop offset="100%" stop-color="#0A0A14"/>
+            </linearGradient>
+            <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#9A7A2E"/>
+              <stop offset="50%" stop-color="#E8C97A"/>
+              <stop offset="100%" stop-color="#9A7A2E"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="190" cy="280" rx="180" ry="200" fill="url(#bodyGlow)"/>
+          <ellipse cx="190" cy="120" rx="80" ry="80" fill="url(#faceGlow)"/>
+          
+          <!-- Judge's robe (body) -->
+          <path d="M80,200 Q80,160 120,150 L190,145 L260,150 Q300,160 300,200 L310,420 Q250,430 190,432 Q130,430 70,420 Z" fill="url(#robeGrad)"/>
+          <!-- Robe highlights -->
+          <path d="M120,160 L190,155 L260,160 L255,420 L125,420 Z" fill="rgba(40,40,80,0.5)"/>
+          <!-- Gold trim on robe -->
+          <path d="M80,200 Q80,160 120,150 L190,145 L260,150 Q300,160 300,200" fill="none" stroke="url(#goldAccent)" stroke-width="3"/>
+          <path d="M115,200 L115,415" stroke="url(#goldAccent)" stroke-width="2" opacity="0.6"/>
+          <path d="M265,200 L265,415" stroke="url(#goldAccent)" stroke-width="2" opacity="0.6"/>
+          
+          <!-- White collar / bib -->
+          <path d="M150,148 Q190,160 230,148 L235,200 Q190,215 145,200 Z" fill="#F5EDD6" opacity="0.9"/>
+          <path d="M160,150 L160,195 M200,152 L200,200 M175,151 L175,197 M220,151 L220,197" stroke="rgba(200,185,154,0.3)" stroke-width="1"/>
+          
+          <!-- Neck -->
+          <ellipse cx="190" cy="145" rx="22" ry="15" fill="#C4936A"/>
+          
+          <!-- Head -->
+          <ellipse cx="190" cy="100" rx="50" ry="55" fill="#C4936A"/>
+          
+          <!-- Judge wig (white) -->
+          <path d="M138,70 Q140,30 190,25 Q240,30 242,70" fill="#F0EAD6" stroke="#D4C9A8" stroke-width="1"/>
+          <ellipse cx="148" cy="75" rx="22" ry="30" fill="#F0EAD6" stroke="#D4C9A8" stroke-width="1"/>
+          <ellipse cx="232" cy="75" rx="22" ry="30" fill="#F0EAD6" stroke="#D4C9A8" stroke-width="1"/>
+          <!-- Wig curls -->
+          <path d="M142,60 Q135,70 142,80 Q135,90 142,100" fill="none" stroke="#C8BDA0" stroke-width="1.5"/>
+          <path d="M148,58 Q141,68 148,78 Q141,88 148,98" fill="none" stroke="#C8BDA0" stroke-width="1.5"/>
+          <path d="M238,60 Q245,70 238,80 Q245,90 238,100" fill="none" stroke="#C8BDA0" stroke-width="1.5"/>
+          <path d="M232,58 Q239,68 232,78 Q239,88 232,98" fill="none" stroke="#C8BDA0" stroke-width="1.5"/>
+          <!-- Top wig detail -->
+          <path d="M160,28 Q190,20 220,28" fill="none" stroke="#C8BDA0" stroke-width="2"/>
+          
+          <!-- Face details -->
+          <!-- Eyes -->
+          <ellipse cx="174" cy="95" rx="8" ry="6" fill="white"/>
+          <ellipse cx="206" cy="95" rx="8" ry="6" fill="white"/>
+          <ellipse cx="175" cy="96" rx="5" ry="5" fill="#2C1A0E"/>
+          <ellipse cx="207" cy="96" rx="5" ry="5" fill="#2C1A0E"/>
+          <ellipse cx="176" cy="95" rx="2" ry="2" fill="white"/>
+          <ellipse cx="208" cy="95" rx="2" ry="2" fill="white"/>
+          <!-- Eyebrows (authoritative) -->
+          <path d="M165,87 Q175,83 185,86" stroke="#5C3A1E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M195,86 Q205,83 215,87" stroke="#5C3A1E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Nose -->
+          <path d="M187,100 Q190,115 193,100" stroke="#A0704A" stroke-width="1.5" fill="none"/>
+          <path d="M182,114 Q190,120 198,114" fill="#B8825A" opacity="0.6"/>
+          <!-- Mouth (stern) -->
+          <path d="M175,125 Q190,130 205,125" stroke="#8B5E3C" stroke-width="2" fill="none"/>
+          <!-- Chin/jaw definition -->
+          <path d="M160,130 Q190,148 220,130" fill="#B8825A" opacity="0.2"/>
+          
+          <!-- Left arm holding gavel -->
+          <path d="M80,200 Q60,220 55,270 Q52,290 65,295 Q80,298 90,280 Q100,260 110,240 L130,220 L115,200 Z" fill="url(#robeGrad)"/>
+          <!-- Gold sleeve trim -->
+          <path d="M65,290 Q80,298 90,280" fill="none" stroke="url(#goldAccent)" stroke-width="2.5"/>
+          <!-- Left hand -->
+          <ellipse cx="62" cy="302" rx="14" ry="10" fill="#C4936A"/>
+          <!-- Gavel handle -->
+          <rect x="50" y="290" width="8" height="45" rx="3" fill="#6B3A2A" transform="rotate(-20 54 312)"/>
+          <!-- Gavel head -->
+          <rect x="32" y="268" width="36" height="14" rx="3" fill="#C9A84C"/>
+          <!-- Gavel strike indicator -->
+          <path d="M25,260 Q35,255 45,265" stroke="#E8C97A" stroke-width="2" fill="none" opacity="0.7"/>
+          
+          <!-- Right arm pointing/gesturing -->
+          <path d="M300,200 Q320,220 330,260 Q338,285 325,295 Q310,305 295,285 Q285,265 270,245 L255,220 L265,200 Z" fill="url(#robeGrad)"/>
+          <path d="M325,290 Q310,305 295,285" fill="none" stroke="url(#goldAccent)" stroke-width="2.5"/>
+          <!-- Right hand pointing -->
+          <ellipse cx="332" cy="300" rx="13" ry="9" fill="#C4936A"/>
+          <!-- Pointing finger -->
+          <path d="M332,290 Q340,278 345,270" stroke="#C4936A" stroke-width="8" fill="none" stroke-linecap="round"/>
+          
+          <!-- Document / Order book in lap -->
+          <rect x="140" y="290" width="100" height="70" rx="4" fill="#8B1A1A"/>
+          <rect x="144" y="294" width="92" height="62" rx="2" fill="#6B0000"/>
+          <text x="190" y="318" text-anchor="middle" fill="#C9A84C" font-size="8" font-family="serif" font-weight="bold">ORDER</text>
+          <line x1="155" y1="328" x2="225" y2="328" stroke="#C9A84C" stroke-width="1" opacity="0.6"/>
+          <line x1="155" y1="336" x2="215" y2="336" stroke="#C9A84C" stroke-width="0.8" opacity="0.4"/>
+          <line x1="155" y1="343" x2="220" y2="343" stroke="#C9A84C" stroke-width="0.8" opacity="0.4"/>
+          <line x1="155" y1="350" x2="210" y2="350" stroke="#C9A84C" stroke-width="0.8" opacity="0.4"/>
+          
+          <!-- Scales of justice emblem on robe chest -->
+          <circle cx="190" cy="245" r="18" fill="none" stroke="#C9A84C" stroke-width="1.5" opacity="0.5"/>
+          <line x1="190" y1="232" x2="190" y2="258" stroke="#C9A84C" stroke-width="1.5" opacity="0.6"/>
+          <line x1="178" y1="237" x2="202" y2="237" stroke="#C9A84C" stroke-width="1.5" opacity="0.6"/>
+          <line x1="178" y1="237" x2="174" y2="246" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
+          <line x1="202" y1="237" x2="206" y2="246" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
+          <ellipse cx="174" cy="247" rx="5" ry="3" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
+          <ellipse cx="206" cy="247" rx="5" ry="3" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.5"/>
+          
+          <!-- "ORDER IN THE COURT" speech bubble -->
+          <rect x="230" y="50" width="145" height="42" rx="8" fill="#1A0A00" stroke="#C9A84C" stroke-width="1.5"/>
+          <path d="M240,92 L235,105 L255,92" fill="#1A0A00" stroke="#C9A84C" stroke-width="1.5"/>
+          <text x="303" y="68" text-anchor="middle" fill="#C9A84C" font-size="9" font-family="serif" font-weight="bold">ORDER IN THE</text>
+          <text x="303" y="83" text-anchor="middle" fill="#E8C97A" font-size="11" font-family="serif" font-weight="bold">COURT!</text>
+          
+          <!-- Decorative base particles -->
+          <circle cx="100" cy="420" r="2" fill="#C9A84C" opacity="0.4"/>
+          <circle cx="280" cy="418" r="2" fill="#C9A84C" opacity="0.4"/>
+          <circle cx="160" cy="430" r="1.5" fill="#C9A84C" opacity="0.3"/>
+        </svg>
+        <div class="judge-podium">
+          <span class="order-badge">⚖ COURT IN SESSION</span>
+          <span class="judge-podium-text">LEXAID LEGAL SERVICES</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-num">30+</div><div class="stat-label">Expert Lawyers</div></div>
+    <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Cases Resolved</div></div>
+    <div class="stat"><div class="stat-num">25+</div><div class="stat-label">Districts Covered</div></div>
+    <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">AI Legal Support</div></div>
+    <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Letter Templates</div></div>
+  </div>
+</div>
+
+<!-- RIGHTS SECTION -->
+<section id="rights">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">⚖ Fundamental Rights</div>
+      <h2>Know Your <em>Basic Rights</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Every Indian citizen is guaranteed these fundamental rights under the Constitution. Know them. Protect them.</p>
+    </div>
+    <div class="rights-grid">
+      <div class="right-card"><div class="right-icon">🛡️</div><h3>Right to Equality</h3><p>Article 14-18: Equality before law, prohibition of discrimination on grounds of religion, race, caste, sex or place of birth.</p></div>
+      <div class="right-card"><div class="right-icon">🗣️</div><h3>Freedom of Speech</h3><p>Article 19: Right to freedom of speech and expression, peaceful assembly, movement, and practice of any profession.</p></div>
+      <div class="right-card"><div class="right-icon">⚖️</div><h3>Right Against Exploitation</h3><p>Article 23-24: Prohibition of traffic in human beings, forced labour, and employment of children in hazardous industries.</p></div>
+      <div class="right-card"><div class="right-icon">🙏</div><h3>Religious Freedom</h3><p>Article 25-28: Freedom of conscience, free profession, practice and propagation of religion for all citizens.</p></div>
+      <div class="right-card"><div class="right-icon">📚</div><h3>Cultural & Educational Rights</h3><p>Article 29-30: Rights of minorities to conserve language and culture, right to establish educational institutions.</p></div>
+      <div class="right-card"><div class="right-icon">⚡</div><h3>Constitutional Remedies</h3><p>Article 32: Right to move the Supreme Court for enforcement of fundamental rights — the "heart and soul" of the Constitution.</p></div>
+      <div class="right-card"><div class="right-icon">🏠</div><h3>Right to Privacy</h3><p>Article 21: Right to life and personal liberty includes the right to privacy as a fundamental right (Supreme Court 2017).</p></div>
+      <div class="right-card"><div class="right-icon">🎓</div><h3>Right to Education</h3><p>Article 21A: Free and compulsory education for all children of the age of six to fourteen years is a fundamental right.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LAWYERS SECTION -->
+<section id="lawyers" style="background: var(--black-soft);">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">👨‍⚖️ Our Advocates</div>
+      <h2>Expert Lawyers Across <em>West Bengal</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Connect with verified, experienced legal professionals from across West Bengal. First consultation ₹499 only.</p>
+    </div>
+    <div class="lawyers-grid" id="lawyersGrid"></div>
+  </div>
+</section>
+
+<!-- AI ADVISOR SECTION -->
+<section id="ai" class="ai-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">🤖 AI Legal Advisor</div>
+      <h2>Get Instant <em>AI-Powered</em> Legal Advice</h2>
+      <div class="gold-divider"></div>
+    </div>
+    <div class="ai-grid">
+      <div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--white);margin-bottom:16px;">How It Works</h3>
+        <p style="color:var(--white-dim);line-height:1.8;margin-bottom:20px;">Describe your legal situation to our AI Advisor. It will analyze your case, identify applicable laws, suggest next steps, and recommend the right type of lawyer for your matter.</p>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:28px;">
+          <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--black-card);border:1px solid rgba(201,168,76,0.1);border-radius:4px;">
+            <span style="font-size:1.5rem;">1️⃣</span>
+            <div><strong style="color:var(--gold);display:block;margin-bottom:4px;">Describe Your Situation</strong><span style="color:var(--white-dim);font-size:0.9rem;">Tell us about your legal issue in detail — property, family, criminal, labour, or consumer matters.</span></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--black-card);border:1px solid rgba(201,168,76,0.1);border-radius:4px;">
+            <span style="font-size:1.5rem;">2️⃣</span>
+            <div><strong style="color:var(--gold);display:block;margin-bottom:4px;">AI Analyzes & Advises</strong><span style="color:var(--white-dim);font-size:0.9rem;">Our AI identifies applicable laws, rights, and immediate steps you should take.</span></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--black-card);border:1px solid rgba(201,168,76,0.1);border-radius:4px;">
+            <span style="font-size:1.5rem;">3️⃣</span>
+            <div><strong style="color:var(--gold);display:block;margin-bottom:4px;">Connect With a Lawyer</strong><span style="color:var(--white-dim);font-size:0.9rem;">Get matched with the right specialist lawyer from our West Bengal network.</span></div>
+          </div>
+        </div>
+        <button class="btn-primary" onclick="openModal('aiModal')">Start AI Consultation — ₹0</button>
+      </div>
+      <div class="ai-visual">
+        <div class="chat-window">
+          <div class="chat-header">
+            <span class="chat-icon">⚖️</span>
+            <span class="chat-title">LexAid AI Advisor</span>
+            <span class="chat-status">● Online</span>
+          </div>
+          <div class="chat-msg">
+            <div class="msg-label">AI Advisor</div>
+            <div class="msg-ai">Namaskar! I'm your LexAid AI Legal Advisor. Please describe your legal situation and I'll guide you on the applicable laws and steps to take. Your information is completely confidential.</div>
+          </div>
+          <div class="chat-msg">
+            <div class="msg-label" style="text-align:right;">You</div>
+            <div class="msg-user">My landlord is refusing to return my security deposit after I vacated the property 3 months ago.</div>
+          </div>
+          <div class="chat-msg">
+            <div class="msg-label">AI Advisor</div>
+            <div class="msg-ai">This falls under the West Bengal Premises Tenancy Act and Consumer Protection Act. Your landlord is legally required to return your deposit within 30 days of vacating. You can: 1) Send a legal notice, 2) File in Consumer Forum, 3) Approach Rent Controller. I recommend consulting our tenancy lawyer. Shall I draft a legal notice for you?</div>
+          </div>
+          <div class="chat-input-wrap">
+            <input class="chat-input" placeholder="Describe your legal issue..." id="demoInput">
+            <button class="chat-send" onclick="openModal('aiModal')">Ask →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSTITUTION -->
+<section id="constitution" class="constitution-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📜 Indian Constitution</div>
+      <h2>Access the <em>Constitution of India</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Browse the fundamental law of India. Know your rights, duties, and the structure of the state.</p>
+    </div>
+    <div class="constitution-grid">
+      <div class="constitution-card">
+        <div class="const-num">I</div>
+        <div class="const-title">Fundamental Rights</div>
+        <div class="const-desc">Articles 12–35 guarantee six fundamental rights to all citizens, including equality, freedom, and remedies.</div>
+        <button class="btn-read" onclick="openConstModal('Fundamental Rights','Articles 12-35 of the Indian Constitution guarantee six fundamental rights: Right to Equality (14-18), Right to Freedom (19-22), Right against Exploitation (23-24), Right to Freedom of Religion (25-28), Cultural and Educational Rights (29-30), and Right to Constitutional Remedies (32-35). These rights are justiciable and enforceable in courts.')">Read Articles →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">II</div>
+        <div class="const-title">Directive Principles</div>
+        <div class="const-desc">Articles 36–51 contain guidelines for the state to establish a just social and economic order.</div>
+        <button class="btn-read" onclick="openConstModal('Directive Principles of State Policy','Articles 36-51 direct the state to strive to promote the welfare of the people by securing and protecting a social order in which justice—social, economic, and political—pervades all institutions of national life. Key directives include equal pay for equal work, right to education, right to work, and public health.')">Read Articles →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">III</div>
+        <div class="const-title">Fundamental Duties</div>
+        <div class="const-desc">Article 51A lists 11 fundamental duties of every Indian citizen towards the nation.</div>
+        <button class="btn-read" onclick="openConstModal('Fundamental Duties','Article 51A imposes 11 fundamental duties on every citizen: Abide by the Constitution, cherish the ideals of the freedom struggle, uphold sovereignty and integrity of India, defend the country, promote harmony, preserve heritage, protect natural environment, develop scientific temper, safeguard public property, strive for excellence, and provide education to children.')">Read Articles →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">IV</div>
+        <div class="const-title">Criminal Law (CrPC & IPC)</div>
+        <div class="const-desc">Understand your rights when arrested, rights of accused, bail provisions, and criminal procedures.</div>
+        <button class="btn-read" onclick="openConstModal('Criminal Rights & Procedures','Under Section 50 CrPC, an arrested person must be informed of the grounds of arrest. Under Article 22, every arrested person has the right to consult a lawyer. Under Section 57 CrPC, no person can be detained beyond 24 hours without magistrate approval. The right to bail exists for most bailable offences under Section 436 CrPC.')">Read More →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">V</div>
+        <div class="const-title">Consumer Rights</div>
+        <div class="const-desc">Consumer Protection Act 2019: Know your rights as a consumer and how to file complaints.</div>
+        <button class="btn-read" onclick="openConstModal('Consumer Rights','The Consumer Protection Act 2019 provides: Right to be protected against hazardous goods, Right to be informed, Right to choose, Right to be heard, Right to seek redressal, Right to consumer education. Complaints can be filed at District Forum (up to ₹1 crore), State Commission (₹1-10 crore), or National Commission (above ₹10 crore).')">Read More →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">VI</div>
+        <div class="const-title">Labour & Employment Laws</div>
+        <div class="const-desc">Industrial Disputes Act, Minimum Wages Act, POSH Act, and workers' rights in West Bengal.</div>
+        <button class="btn-read" onclick="openConstModal('Labour & Employment Rights','Key laws: Minimum Wages Act 1948 (right to minimum wage), Industrial Disputes Act 1947 (protection against unfair dismissal), POSH Act 2013 (prevention of sexual harassment at workplace), Payment of Gratuity Act 1972 (gratuity after 5 years), Employees Provident Fund Act 1952 (PF benefits), Contract Labour Act 1970.')">Read More →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">VII</div>
+        <div class="const-title">Property & Tenancy Laws</div>
+        <div class="const-desc">West Bengal Premises Tenancy Act, Transfer of Property Act, and property dispute rights.</div>
+        <button class="btn-read" onclick="openConstModal('Property & Tenancy Laws','The West Bengal Premises Tenancy Act 1997 governs landlord-tenant relations. Key rights: Tenants cannot be evicted without notice, Security deposit must be returned within 30 days of vacating, Rent can only be increased as per law, Landlord must maintain basic amenities. For property disputes, the Transfer of Property Act 1882 and Registration Act 1908 apply.')">Read More →</button>
+      </div>
+      <div class="constitution-card">
+        <div class="const-num">VIII</div>
+        <div class="const-title">Family & Personal Laws</div>
+        <div class="const-desc">Hindu Marriage Act, Domestic Violence Act, maintenance rights, divorce procedures, and child custody.</div>
+        <button class="btn-read" onclick="openConstModal('Family & Personal Laws','Key laws: Hindu Marriage Act 1955 (marriage, divorce, maintenance), Protection of Women from Domestic Violence Act 2005 (protection orders, residence rights), Hindu Succession Act 1956 (inheritance), Guardians and Wards Act 1890 (child custody), Muslim Personal Law Application Act 1937, Indian Divorce Act 1869 for Christians.')">Read More →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LETTER TEMPLATES -->
+<section id="templates">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📄 Legal Letter Templates</div>
+      <h2>Print-Ready <em>Legal Letters</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Professional legal letter formats for all common situations. Just print, fill in your details, and submit.</p>
+    </div>
+    <div class="templates-grid">
+      <div class="template-card">
+        <div class="template-icon">🏠</div>
+        <h3>Legal Notice to Landlord</h3>
+        <p>For security deposit recovery, illegal eviction, maintenance failure, or rent receipt disputes.</p>
+        <button class="btn-print" onclick="openLetterModal('Legal Notice to Landlord — Security Deposit Recovery','This is to bring to your notice that I, [Your Full Name], son/daughter of [Father\'s Name], residing at [Your Address], had taken premises at [Property Address] on rent vide rental agreement dated [Date]. I vacated the said premises on [Vacating Date] and handed over the keys. You are in illegal possession of my security deposit of ₹[Amount]. You are hereby called upon to return the said amount within 15 days of receiving this notice, failing which I shall be constrained to initiate appropriate legal proceedings before the competent court/Consumer Forum without further notice.')">🖨️ Download & Print</button>
+      </div>
+      <div class="template-card">
+        <div class="template-icon">👔</div>
+        <h3>Complaint to Labour Commissioner</h3>
+        <p>For wage theft, wrongful termination, PF non-payment, or workplace harassment complaints.</p>
+        <button class="btn-print" onclick="openLetterModal('Complaint to Labour Commissioner — Wage Theft / Wrongful Termination','To, The Labour Commissioner, West Bengal. I, [Your Name], employed as [Designation] at [Company Name], [Company Address], wish to bring to your notice that my employer has [describe grievance: not paid salary for X months / wrongfully terminated without notice / not deposited PF]. My last drawn salary was ₹[Amount]. I have made verbal/written representations dated [Date] but no action has been taken. I request your intervention to ensure compliance with applicable labour laws and payment of my dues amounting to ₹[Total Amount]. Supporting documents are enclosed herewith.')">🖨️ Download & Print</button>
+      </div>
+      <div class="template-card">
+        <div class="template-icon">🏪</div>
+        <h3>Consumer Complaint Letter</h3>
+        <p>For defective products, service deficiency, overcharging, or unfair trade practices.</p>
+        <button class="btn-print" onclick="openLetterModal('Consumer Complaint to District Consumer Forum','To, The President, District Consumer Disputes Redressal Commission, [District]. Complainant: [Your Name, Address, Phone]. Opposite Party: [Company/Shop Name, Address]. Subject: Complaint regarding [defective product/poor service]. I purchased [Product/Service] on [Date] for ₹[Amount] vide Invoice No. [Number]. The said [product/service] was found to be defective/substandard because [describe defect]. Despite repeated requests on [dates], the Opposite Party has failed to replace/repair/refund. I therefore pray that the commission may direct the Opposite Party to [replace/refund/compensate] and pay ₹[Compensation] as compensation for mental agony and legal costs.')">🖨️ Download & Print</button>
+      </div>
+      <div class="template-card">
+        <div class="template-icon">👮</div>
+        <h3>FIR / Police Complaint Draft</h3>
+        <p>For filing complaints with police regarding theft, fraud, assault, cheating, or harassment.</p>
+        <button class="btn-print" onclick="openLetterModal('Police Complaint / FIR Draft','To, The Officer-in-Charge, [Police Station Name] Police Station, [District], West Bengal. Sir/Madam, I, [Your Name], aged [Age], son/daughter of [Father\'s Name], residing at [Address], contact: [Phone], wish to report the following incident: On [Date] at approximately [Time], at [Location], [Name of accused, if known] did [describe the incident in detail: theft/fraud/assault/cheating]. The value of property stolen/loss caused is approximately ₹[Amount]. Witnesses to the incident are [Names if any]. I request you to register my FIR and take appropriate legal action against the accused. Yours faithfully, [Signature, Date]')">🖨️ Download & Print</button>
+      </div>
+      <div class="template-card">
+        <div class="template-icon">💔</div>
+        <h3>Domestic Violence Complaint</h3>
+        <p>Application to Magistrate under Protection of Women from Domestic Violence Act 2005.</p>
+        <button class="btn-print" onclick="openLetterModal('Application under Domestic Violence Act 2005','To, The Judicial Magistrate, [Court Name]. Application under Section 12 of the Protection of Women from Domestic Violence Act, 2005. Aggrieved Person: [Your Name, Address]. Respondent: [Name, Address, Relationship]. That the Applicant and Respondent are [relationship] since [Date]. That the Respondent has subjected the Applicant to domestic violence including [physical abuse/verbal abuse/economic abuse/sexual abuse] as described below: [Describe incidents with dates]. The Applicant apprehends further domestic violence and therefore prays for: 1. Protection Order, 2. Residence Order, 3. Monetary Relief of ₹[Amount], 4. Custody Order for [child name if applicable]. Deponent, [Signature, Date]')">🖨️ Download & Print</button>
+      </div>
+      <div class="template-card">
+        <div class="template-icon">🏦</div>
+        <h3>RTI Application</h3>
+        <p>Right to Information application to any Central or State Government department.</p>
+        <button class="btn-print" onclick="openLetterModal('RTI Application under Right to Information Act 2005','To, The Public Information Officer, [Department/Ministry Name], [Address]. Sub: Application under Right to Information Act, 2005. I, [Your Name], son/daughter of [Father\'s Name], residing at [Address], hereby request the following information under Section 6(1) of the RTI Act, 2005: 1. [First information sought], 2. [Second information sought], 3. [Third information sought]. The period for which information is sought: [Date range]. I am enclosing an IPO/DD/Court Fee Stamp of ₹10/- as application fee. If the information sought pertains to life and liberty of a person, I request it be provided within 48 hours. [Your Signature, Date, Contact]')">🖨️ Download & Print</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="blog-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📰 Legal Blog</div>
+      <h2>Stay Informed with <em>LexAid Insights</em></h2>
+      <div class="gold-divider"></div>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-thumb">📋</div>
+        <div class="blog-body">
+          <div class="blog-tag">Property Law</div>
+          <h3>New Tenancy Rules in West Bengal 2024: What Tenants & Landlords Must Know</h3>
+          <p>Recent amendments to the WB Premises Tenancy Act affect security deposits, eviction procedures, and rent increase caps. Here's a comprehensive guide.</p>
+          <div class="blog-meta">By Adv. Debashis Chatterjee · 8 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">⚖️</div>
+        <div class="blog-body">
+          <div class="blog-tag">Consumer Rights</div>
+          <h3>How to File a Consumer Complaint Online in West Bengal: Step-by-Step 2024</h3>
+          <p>The NCDRC portal makes it easier than ever to file consumer complaints from home. Here's how to navigate the process and win your case.</p>
+          <div class="blog-meta">By Adv. Priya Banerjee · 6 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">👨‍👩‍👧</div>
+        <div class="blog-body">
+          <div class="blog-tag">Family Law</div>
+          <h3>Rights of Women in Divorce: Maintenance, Property & Child Custody in India</h3>
+          <p>Understanding Section 125 CrPC maintenance, streedhan rights, and child custody laws can make a critical difference in family court proceedings.</p>
+          <div class="blog-meta">By Adv. Ananya Roy · 10 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">🔒</div>
+        <div class="blog-body">
+          <div class="blog-tag">Criminal Law</div>
+          <h3>Your Rights When Arrested: What Police Can and Cannot Do</h3>
+          <p>Many citizens don't know their rights during arrest. Know about the right to remain silent, right to legal aid, and when police overstep boundaries.</p>
+          <div class="blog-meta">By Adv. Santanu Das · 7 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">💼</div>
+        <div class="blog-body">
+          <div class="blog-tag">Labour Law</div>
+          <h3>POSH Act 2013: How to Report Workplace Sexual Harassment in WB</h3>
+          <p>Every organisation with 10+ employees must have an Internal Committee. Know how to file a complaint and what protections you have under POSH.</p>
+          <div class="blog-meta">By Adv. Moumita Sen · 9 min read</div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">📜</div>
+        <div class="blog-body">
+          <div class="blog-tag">RTI</div>
+          <h3>Using RTI to Fight Government Corruption: Success Stories from West Bengal</h3>
+          <p>Real cases where ordinary citizens used the Right to Information Act to expose corruption, recover dues, and hold officials accountable in WB.</p>
+          <div class="blog-meta">By Adv. Rahul Ghosh · 12 min read</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;"><button class="btn-secondary">View All Articles →</button></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="background:var(--black-mid);">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">💰 Consultation Fees</div>
+      <h2>Transparent <em>Pricing</em> Plans</h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Professional legal consultation at fair, transparent rates. No hidden charges. All consultations are paid services.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-icon">📋</div>
+        <div class="price-name">Basic Consultation</div>
+        <div class="price-amount">₹499</div>
+        <div class="price-period">per session (30 min)</div>
+        <ul class="price-features">
+          <li>30-minute video/phone consultation</li>
+          <li>Legal opinion on your case</li>
+          <li>Next steps guidance</li>
+          <li>One follow-up query (email)</li>
+          <li>AI pre-analysis of case</li>
+        </ul>
+        <button class="btn-plan btn-plan-outline" onclick="openModal('consultModal')">Book Now</button>
+      </div>
+      <div class="price-card featured">
+        <div class="price-icon">⚖️</div>
+        <div class="price-name">Standard Consultation</div>
+        <div class="price-amount">₹999</div>
+        <div class="price-period">per session (60 min)</div>
+        <ul class="price-features">
+          <li>60-minute in-depth consultation</li>
+          <li>Written legal opinion</li>
+          <li>Strategy & case planning</li>
+          <li>3 follow-up queries (email)</li>
+          <li>Letter drafting assistance</li>
+          <li>Document review (up to 5 docs)</li>
+        </ul>
+        <button class="btn-plan btn-plan-fill" onclick="openModal('consultModal')">Book Now</button>
+      </div>
+      <div class="price-card">
+        <div class="price-icon">🏛️</div>
+        <div class="price-name">Full Representation</div>
+        <div class="price-amount">₹5,000+</div>
+        <div class="price-period">case-based pricing</div>
+        <ul class="price-features">
+          <li>Complete case representation</li>
+          <li>Court appearances</li>
+          <li>All documentation handled</li>
+          <li>Unlimited consultations</li>
+          <li>Priority lawyer access</li>
+          <li>Regular case updates</li>
+        </ul>
+        <button class="btn-plan btn-plan-outline" onclick="openModal('consultModal')">Enquire Now</button>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:30px;padding:20px;background:rgba(201,168,76,0.05);border:1px solid rgba(201,168,76,0.15);border-radius:4px;max-width:600px;margin-left:auto;margin-right:auto;">
+      <p style="color:var(--gold);font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:8px;">🤖 AI Legal Advisor — Always Free</p>
+      <p style="color:var(--white-dim);font-size:0.9rem;">Our AI Advisor is available 24/7 at no cost to help you understand your situation before booking a paid consultation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>⚖ LexAid</h3>
+        <p>West Bengal's trusted legal companion. Empowering citizens with knowledge, connecting them with expert lawyers, and making justice accessible for all.</p>
+        <div style="display:flex;gap:12px;margin-top:20px;">
+          <a href="#" style="color:var(--gold);font-size:1.2rem;">📘</a>
+          <a href="#" style="color:var(--gold);font-size:1.2rem;">🐦</a>
+          <a href="#" style="color:var(--gold);font-size:1.2rem;">📸</a>
+          <a href="#" style="color:var(--gold);font-size:1.2rem;">💼</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#ai">AI Legal Advisor</a>
+        <a href="#lawyers">Find a Lawyer</a>
+        <a href="#templates">Letter Templates</a>
+        <a href="#constitution">Constitution</a>
+        <a href="#pricing">Consultation Fees</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal Areas</h4>
+        <a href="#">Property Law</a>
+        <a href="#">Family Law</a>
+        <a href="#">Criminal Law</a>
+        <a href="#">Labour Law</a>
+        <a href="#">Consumer Rights</a>
+        <a href="#">RTI & PILs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#blog">Blog</a>
+        <a href="#">About LexAid</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+    <div class="ornament">✦ ⚖ ✦</div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 LexAid. All rights reserved. West Bengal, India.</span>
+      <span class="footer-law" style="font-size:0.75rem;color:rgba(201,168,76,0.4);text-align:right;max-width:400px;">Disclaimer: LexAid provides legal information and connects users with lawyers. This does not constitute legal advice. Consult a qualified advocate for your specific matter.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CHATBOT -->
+<div class="chatbot-float">
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <span class="chatbot-header-icon">⚖️</span>
+      <div class="chatbot-header-info">
+        <div class="chatbot-header-name">LexAid AI Advisor</div>
+        <div class="chatbot-header-status">● Online — Ready to Help</div>
+      </div>
+      <button class="chatbot-close" onclick="toggleChatbot()">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="cb-msg-bot">Namaskar! 🙏 I'm your LexAid AI Legal Advisor. Tell me about your legal situation and I'll guide you on the applicable laws and steps. How can I help you today?</div>
+    </div>
+    <div class="chatbot-input-area">
+      <input class="chatbot-input" id="chatInput" placeholder="Describe your legal issue..." onkeypress="if(event.key==='Enter')sendChatMsg()">
+      <button class="chatbot-send" onclick="sendChatMsg()">→</button>
+    </div>
+  </div>
+  <button class="chatbot-btn" onclick="toggleChatbot()" title="AI Legal Advisor">⚖️</button>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+    <h3>Welcome Back</h3>
+    <p>Sign in to access your case history, saved lawyers, and consultations.</p>
+    <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+    <div class="form-group"><label>Password</label><input type="password" placeholder="••••••••"></div>
+    <button class="btn-primary" style="width:100%;padding:13px;" onclick="closeModal('loginModal')">Sign In →</button>
+    <div class="modal-divider">— or —</div>
+    <button class="btn-secondary" style="width:100%;padding:13px;" onclick="closeModal('loginModal')">Create New Account</button>
+    <p style="font-size:0.8rem;text-align:center;margin-top:14px;color:var(--white-dim);">Forgot password? <a href="#" style="color:var(--gold);">Reset here</a></p>
+  </div>
+</div>
+
+<!-- CONSULTATION MODAL -->
+<div class="modal-overlay" id="consultModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('consultModal')">✕</button>
+    <h3>Book Consultation</h3>
+    <p>Fill in your details and we'll connect you with the right lawyer for your case.</p>
+    <div class="form-group"><label>Your Full Name</label><input type="text" placeholder="Rajesh Kumar Sharma"></div>
+    <div class="form-group"><label>Mobile Number</label><input type="tel" placeholder="+91 98765 43210"></div>
+    <div class="form-group"><label>Legal Matter Type</label>
+      <select>
+        <option>Select Type of Legal Matter</option>
+        <option>Property / Tenancy Dispute</option>
+        <option>Family Law / Divorce</option>
+        <option>Criminal Matter</option>
+        <option>Consumer Complaint</option>
+        <option>Labour / Employment</option>
+        <option>RTI / PIL</option>
+        <option>Business / Commercial</option>
+        <option>Cyber Crime</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <div class="form-group"><label>Consultation Type</label>
+      <select>
+        <option>Basic — ₹499 (30 min)</option>
+        <option>Standard — ₹999 (60 min)</option>
+        <option>Full Representation — ₹5000+</option>
+      </select>
+    </div>
+    <div class="form-group"><label>Briefly Describe Your Issue</label><textarea placeholder="Please describe your legal situation in a few lines..."></textarea></div>
+    <button class="btn-primary" style="width:100%;padding:13px;" onclick="closeModal('consultModal')">Proceed to Payment →</button>
+  </div>
+</div>
+
+<!-- AI MODAL -->
+<div class="modal-overlay" id="aiModal">
+  <div class="modal" style="max-width:580px;">
+    <button class="modal-close" onclick="closeModal('aiModal')">✕</button>
+    <h3>AI Legal Advisor</h3>
+    <p>Describe your situation in detail for accurate legal guidance. This service is free.</p>
+    <div style="background:var(--black-card);border:1px solid rgba(201,168,76,0.15);border-radius:4px;padding:16px;margin-bottom:16px;max-height:240px;overflow-y:auto;" id="aiMessages">
+      <div style="margin-bottom:12px;"><div style="font-size:0.75rem;color:var(--gold);margin-bottom:6px;letter-spacing:1px;text-transform:uppercase;">AI ADVISOR</div><div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.12);border-radius:8px;padding:12px;color:var(--white-dim);font-size:0.9rem;line-height:1.6;">Namaskar! I'm LexAid's AI Legal Advisor. Please describe your legal matter in detail — including what happened, who is involved, and what outcome you seek. I'll identify applicable laws and guide you on next steps.</div></div>
+    </div>
+    <div class="form-group"><textarea id="aiInput" placeholder="Describe your legal issue in detail..." style="min-height:100px;"></textarea></div>
+    <button class="btn-primary" style="width:100%;padding:13px;" onclick="getAIAdvice()">Get Legal Advice →</button>
+  </div>
+</div>
+
+<!-- CONSTITUTION MODAL -->
+<div class="modal-overlay" id="constModal">
+  <div class="modal const-modal">
+    <button class="modal-close" onclick="closeModal('constModal')">✕</button>
+    <h3 id="constModalTitle">Constitutional Provisions</h3>
+    <div class="gold-divider" style="margin:12px 0 20px;"></div>
+    <div class="const-article">
+      <p id="constModalContent" style="color:var(--white-dim);line-height:1.8;font-size:0.95rem;"></p>
+    </div>
+    <div style="margin-top:20px;padding:16px;background:rgba(201,168,76,0.05);border:1px solid rgba(201,168,76,0.15);border-radius:4px;">
+      <p style="color:var(--gold);font-size:0.85rem;margin-bottom:8px;">Need help with a related matter?</p>
+      <button class="btn-primary" onclick="closeModal('constModal');openModal('consultModal')">Book Lawyer Consultation →</button>
+    </div>
+  </div>
+</div>
+
+<!-- LETTER MODAL -->
+<div class="modal-overlay" id="letterModal">
+  <div class="modal letter-modal">
+    <button class="modal-close" onclick="closeModal('letterModal')">✕</button>
+    <h3 id="letterModalTitle">Legal Letter Template</h3>
+    <p style="color:var(--white-dim);font-size:0.85rem;margin-bottom:16px;">Fill in the highlighted fields with your details before printing.</p>
+    <div class="letter-preview" id="letterContent"></div>
+    <button class="btn-print-final" onclick="printLetter()">🖨️ Print Letter Now</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
